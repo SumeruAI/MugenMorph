@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.venv/
+*.egg-info/
+.env
+weights/
+assets/portraits/*
+!assets/portraits/example.jpg
+!assets/portraits/example-neutral.jpg
+!assets/portraits/neutral-driving.jpg
+assets/samples/*
+!assets/samples/speech.wav
+output/
+dist/
+
+# Local downloads, credentials and build products
+*.tar
+*.tar.gz
+*.partial
+*.log
+.env.*
+build/
+.cache/
+.DS_Store

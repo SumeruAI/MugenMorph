@@ -1,0 +1,75 @@
+{
+  "weights/emotions.npz": {
+    "size": 8892
+  },
+  "weights/hubert/config.json": {
+    "size": 1376,
+    "url": "https://huggingface.co/facebook/hubert-large-ls960-ft/resolve/ece5fabbf034c1073acae96d5401b25be96709d8/config.json"
+  },
+  "weights/hubert/pytorch_model.bin": {
+    "size": 1262057559,
+    "url": "https://huggingface.co/facebook/hubert-large-ls960-ft/resolve/ece5fabbf034c1073acae96d5401b25be96709d8/pytorch_model.bin"
+  },
+  "weights/model.pt": {
+    "size": 292589323
+  },
+  "weights/personalive/personalive/denoising_unet.pth": {
+    "size": 4927015578,
+    "url": "https://huggingface.co/huaichang/PersonaLive/resolve/b247581c0361b8bee0aa7232eea6e3fdd6e38e60/pretrained_weights/personalive/denoising_unet.pth",
+    "offline_sha256": "43909efa6e1bfc09ba9ccf44936fc9d458af6a870cd6a7e9175d37105a0868a4"
+  },
+  "weights/personalive/personalive/motion_encoder.pth": {
+    "size": 246719031,
+    "url": "https://huggingface.co/huaichang/PersonaLive/resolve/b247581c0361b8bee0aa7232eea6e3fdd6e38e60/pretrained_weights/personalive/motion_encoder.pth",
+    "offline_sha256": "0d3e182eb20430eb6972b648f4e6565acd6f61d758f8e4de32123cdd505c9163"
+  },
+  "weights/personalive/personalive/motion_extractor.pth": {
+    "size": 112545506,
+    "url": "https://huggingface.co/huaichang/PersonaLive/resolve/b247581c0361b8bee0aa7232eea6e3fdd6e38e60/pretrained_weights/personalive/motion_extractor.pth"
+  },
+  "weights/personalive/personalive/pose_guider.pth": {
+    "size": 4351790,
+    "url": "https://huggingface.co/huaichang/PersonaLive/resolve/b247581c0361b8bee0aa7232eea6e3fdd6e38e60/pretrained_weights/personalive/pose_guider.pth",
+    "offline_sha256": "213992e23afccf874ac5afc2d8ebb18cffa46ebe56389847df19e26872cec7e4"
+  },
+  "weights/personalive/personalive/reference_unet.pth": {
+    "size": 3438324340,
+    "url": "https://huggingface.co/huaichang/PersonaLive/resolve/b247581c0361b8bee0aa7232eea6e3fdd6e38e60/pretrained_weights/personalive/reference_unet.pth",
+    "offline_sha256": "03ab91cd7d104cd8ce562c59e644953c7579d74e895b48a797cee9436e7c54ca"
+  },
+  "weights/personalive/personalive/temporal_module.pth": {
+    "size": 1817903018,
+    "url": "https://huggingface.co/huaichang/PersonaLive/resolve/b247581c0361b8bee0aa7232eea6e3fdd6e38e60/pretrained_weights/personalive/temporal_module.pth",
+    "offline_sha256": "c56f402953554c3b0dcb0b7c6d22a8cc3268227e5d173b63fbcfaa0790842625"
+  },
+  "weights/personalive/sd-image-variations-diffusers/image_encoder/config.json": {
+    "size": 703,
+    "url": "https://huggingface.co/lambda/sd-image-variations-diffusers/resolve/42bc0ee1726b141d49f519a6ea02ccfbf073db2e/image_encoder/config.json",
+    "offline_sha256": "197076a1643cc1f66cfa8bbb2528a9ef6a45962327c0ed3a0a815598f79a23fa"
+  },
+  "weights/personalive/sd-image-variations-diffusers/image_encoder/pytorch_model.bin": {
+    "size": 1215993967,
+    "url": "https://huggingface.co/lambda/sd-image-variations-diffusers/resolve/42bc0ee1726b141d49f519a6ea02ccfbf073db2e/image_encoder/pytorch_model.bin"
+  },
+  "weights/personalive/sd-image-variations-diffusers/unet/config.json": {
+    "size": 871,
+    "url": "https://huggingface.co/lambda/sd-image-variations-diffusers/resolve/42bc0ee1726b141d49f519a6ea02ccfbf073db2e/unet/config.json"
+  },
+  "weights/personalive/sd-vae-ft-mse/config.json": {
+    "size": 547,
+    "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse/resolve/31f26fdeee1355a5c34592e401dd41e45d25a493/config.json"
+  },
+  "weights/personalive/sd-vae-ft-mse/diffusion_pytorch_model.safetensors": {
+    "size": 334643276,
+    "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse/resolve/31f26fdeee1355a5c34592e401dd41e45d25a493/diffusion_pytorch_model.safetensors"
+  },
+  "weights/portrait/renderer.pt": {
+    "size": 3642518917,
+    "url": "https://huggingface.co/YaohuiW/LIA-X/resolve/8dec46fff37d24c473e80c8a12a4fc71d37b19ef/lia-x.pt",
+    "offline_sha256": "139b0699a0b9d5f759ff472400338d25ab05babca1bd80abd3e807b93ad72faf"
+  },
+  "weights/portrait/yunet.onnx": {
+    "size": 232589,
+    "url": "https://huggingface.co/opencv/face_detection_yunet/resolve/3cc26e7f1014a5ee5d74a42acee58bafc9d0a310/face_detection_yunet_2023mar.onnx"
+  }
+}

@@ -1,0 +1,14 @@
+# Dependency versions tested for speech-driven animation.
+numpy==1.26.4
+scipy==1.17.1
+torch==2.14.1
+torchaudio==2.11.1
+torchvision==0.29.2
+transformers==5.27.1
+# Portrait preprocessing and model downloads.
+accelerate==1.16.0
+huggingface-hub==2.8.0
+omegaconf==2.3.0
+opencv-contrib-python==4.11.0.86
+Pillow==13.0.0
+protobuf==4.25.8

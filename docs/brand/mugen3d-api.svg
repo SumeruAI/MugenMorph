@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="40" viewBox="0 0 172 40" role="img" aria-label="Mugen3D API">
+  <defs>
+    <linearGradient id="purple" x2="1" y2=".32">
+      <stop stop-color="#603de0"/><stop offset="1" stop-color="#a22eb9"/>
+    </linearGradient>
+  </defs>
+  <rect width="172" height="40" rx="20" fill="url(#purple)"/>
+  <g fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 10.5l8.5 4.7v9.6L23 29.5l-8.5-4.7v-9.6Z M14.5 15.2 23 20l8.5-4.8M23 20v9.5"/>
+    <path d="M147 24l8-8m-7 0h7v7"/>
+  </g>
+  <text x="41" y="25.2" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="white">Mugen3D API</text>
+</svg>

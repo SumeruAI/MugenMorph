@@ -1,0 +1,10 @@
+cff-version: "1.2.0"
+message: "If you use MugenMorph in your work, please consider citing this repository."
+title: "MugenMorph"
+type: software
+license: "CC-BY-NC-4.0"
+authors:
+  - name: "MugenMorph Contributors"
+version: "0.1.0"
+repository-code: "https://github.com/SumeruAI/MugenMorph"
+url: "https://github.com/SumeruAI/MugenMorph"

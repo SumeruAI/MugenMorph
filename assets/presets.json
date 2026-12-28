@@ -1,0 +1,26 @@
+{
+  "default": "neutral",
+  "styles": {
+    "neutral": {
+      "label": "平静"
+    },
+    "happy": {
+      "label": "开心"
+    },
+    "angry": {
+      "label": "愤怒"
+    },
+    "sad": {
+      "label": "悲伤"
+    },
+    "fear": {
+      "label": "恐惧"
+    },
+    "disgust": {
+      "label": "厌恶"
+    },
+    "surprise": {
+      "label": "惊讶"
+    }
+  }
+}
