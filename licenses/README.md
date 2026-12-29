@@ -40,8 +40,8 @@ specifies academic research only.
 
 ## Example media
 
-The example portraits, the neutral driving image and all sample and demo
-speech recordings are synthetic. MugenMorph uses the neutral driving image
+The sample portraits, neutral driving image, sample audio and narration in the
+2D and 3D videos are synthetic. MugenMorph uses the neutral driving image
 to prepare new portraits. The bundled neutral portrait was prepared from the
 sample photo.
 
@@ -49,7 +49,10 @@ MugenMorph generated the facial motion in the [demo videos](../docs/demos)
 from speech. The project license does not grant rights to third-party images,
 voices or character designs.
 
-The 3D video shows a [MetaHuman](https://www.metahuman.com/en-US/license)
+In the [real-time conversation](../docs/demos/3d-mesh-talking.mp4), a 3D mesh
+avatar responds to recorded questions with synthesized speech.
+
+The [expressive narration video](../docs/demos/arkit-emotions.mp4) shows a [MetaHuman](https://www.metahuman.com/en-US/license)
 preset, a custom ARKit head and
 [AvatarSample_A with Perfect Sync by hinzka](https://hub.vroid.com/en/characters/2287322741607496883/models/1995551907338074831).
 See the [VRoid sample model conditions](https://vroid.pixiv.help/hc/en-us/articles/4402394424089-VRoidPreset-A-Z).

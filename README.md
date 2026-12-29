@@ -88,8 +88,26 @@ https://github.com/user-attachments/assets/1f1db482-8960-4198-96ec-fc41d744bfdc
 
 ### 3D facial animation
 
-MugenMorph can also drive 3D mesh avatars directly from speech.
+MugenMorph can also animate 3D mesh avatars by generating ARKit blendshape coefficients from speech.
 [Try the Mugen3D API](https://mugen3d.sumeruai.com/api)
+
+#### Real-time conversations
+
+The avatar responds in real time with synchronized lip movements, facial expressions, and head motion.
+
+<table align="center">
+<tr>
+<td align="center" width="820">
+
+https://github.com/user-attachments/assets/f0e103c4-ecf9-4477-be2b-3cc0668761c9
+
+</td>
+</tr>
+</table>
+
+#### Expressive narration
+
+A single voice recording drives multiple avatars, each delivering the same lines with different emotions.
 
 <table align="center">
 <tr>

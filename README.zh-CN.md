@@ -85,9 +85,27 @@ https://github.com/user-attachments/assets/1f1db482-8960-4198-96ec-fc41d744bfdc
 </tr>
 </table>
 
-### 3D 表情生成
+### 3D 数字人面部动画
 
-MugenMorph 还能直接用语音驱动 3D 网格数字人的面部表情。[体验 Mugen3D API](https://mugen3d.sumeruai.com/api)
+MugenMorph 还能通过语音生成 ARKit 表情系数，驱动 3D 网格数字人。[体验 Mugen3D API](https://mugen3d.sumeruai.com/api)
+
+#### 实时对话
+
+数字人开口回应时，口型、表情和头部动作随语音节奏实时变化。
+
+<table align="center">
+<tr>
+<td align="center" width="820">
+
+https://github.com/user-attachments/assets/f0e103c4-ecf9-4477-be2b-3cc0668761c9
+
+</td>
+</tr>
+</table>
+
+#### 多情绪口播
+
+同一段录音可以驱动不同的数字人，用多种情绪演绎同一段台词。
 
 <table align="center">
 <tr>
